@@ -1,0 +1,2 @@
+true_vx_nm_per_frame,true_vy_nm_per_frame,est_vx_nm_per_frame,est_vy_nm_per_frame,median_error_before_nm,mean_error_before_nm,rmse_before_nm,median_error_after_nm,mean_error_after_nm,rmse_after_nm,n_localizations
+0.04,-0.025,0.03846020460364013,-0.02231736138384333,17.700185743176814,20.964260820228773,25.977910693212607,5.104796838941303,10.133000119305501,15.260861387000965,965
